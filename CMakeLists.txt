@@ -97,6 +97,10 @@ if (CGUARD_BUILD_TESTS)
     add_test(NAME test_result_only COMMAND test_result_only)
 endif()
 
+install(FILES
+    "${CMAKE_CURRENT_SOURCE_DIR}/LICENSE"
+    DESTINATION "${CMAKE_INSTALL_DATADIR}/licenses/cguard")
+
 install(TARGETS result scope_guard cguard EXPORT cguardTargets)
 install(DIRECTORY include/cguard DESTINATION ${CMAKE_INSTALL_INCLUDEDIR})
 
